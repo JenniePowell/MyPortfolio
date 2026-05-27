@@ -1,0 +1,261 @@
+nav {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    margin-top: -40px;
+    margin-bottom: 40px;
+}
+
+nav a {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 16px;
+    color: #191919;
+    text-decoration: none;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #c97a7b;
+}
+
+.section-light {
+    background-color: #f5f0ed;
+    color: #191919;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    color: #191919;
+    font-size: 80px;
+    font-weight: 300;
+    line-height: 0.9;
+    margin-top: -20px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    font-weight: 300;
+    line-height: 0.9;
+    color: #f5f0ed;
+}
+
+h3 {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 42px;
+    color: #191919;
+    font-weight: 100;
+    line-height: 1.4;
+}
+
+h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #c97a7b;
+    font-style: italic;
+    font-weight: 100;
+    line-height: 1.4;
+    max-width: 80%;
+}
+
+p {
+    font-family: 'Manrope', 'Work Sans', sans-serif;
+    font-size: 18px;
+    line-height: 1.6em;
+    color: #f5f0ed;
+}
+
+a {
+    color: #f5f0ed;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #c97a7b;
+}
+
+.p-black {
+    font-family: 'Manrope', 'Work Sans', sans-serif;
+    font-size: 18px;
+    line-height: 1.4;
+    color: #191919;
+}
+
+.italic {
+    font-style: italic;
+    font-weight: 600;
+
+}
+
+.large-text {
+    font-size: 100px;
+    margin-top: 0px;
+}
+
+.pink-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-style: italic;
+    line-height: 0;
+    color: #c97a7b;
+}
+
+.button {
+    font-family: 'Manrope', 'Work Sans', sans-serif;
+    font-size: 16px;
+    color: #191919;
+    background-color: transparent;
+    border: 1px solid #191919;
+    border-radius: 50px;
+    padding: 10px 35px;
+    display: inline-block;
+}
+
+.button:hover, 
+.button-secondary:hover {
+    color: #191919;
+    background-color: #c97a7b;
+    border: 1px solid #191919;
+}
+
+.button-secondary {
+    font-family: 'Manrope', 'Work Sans', sans-serif;
+    font-size: 16px;
+    color: #f5f0ed;
+    background-color: transparent;
+    border: 1px solid #f5f0ed;
+    border-radius: 50px;
+    padding: 10px 35px;
+    margin-right: 10px;
+    display: inline-block;
+}
+
+.tag {
+    font-family: 'Manrope', 'Work Sans', sans-serif;
+    font-size: 16px;
+    color: #f5f0ed;
+    background-color: #c97a7b;
+    border: 1px solid #c97a7b;
+    border-radius: 50px;
+    padding: 10px 25px;
+    margin:  -20px 10px 0 0;
+    display: inline-block;
+}
+
+.two-columns {
+    display: flex;
+    gap: 0px;
+    flex-wrap: wrap;
+    background-color: #191919;
+    color: white;
+    padding: 60px;
+}
+
+#about {
+    align-items: flex-end;
+}
+
+.two-columns-white {
+    display: flex;
+    gap: 0px;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+    color: #191919;
+    font-size: 84px;
+}
+
+
+.right-column img {
+    height: 1.5em;
+    margin: 40px 20px;
+    width: auto;
+}
+
+.two-columns-light {
+    display: flex;
+    gap: 0px;
+    flex-wrap: wrap;
+    background-color: #f5f0ed;
+    color: #191919;
+    padding: 60px 0;
+    margin: -40px 0 0 0;
+    border-top: 3px dotted #c97a7b;
+}
+
+.three-columns {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.three-columns .column:nth-child(3) {
+    text-align: right;
+}
+
+.column {
+    flex: 1;
+    padding: 20px;
+}
+
+.four-columns {
+    display: flex;
+    gap: 0px;
+    flex-wrap: wrap;
+}
+
+.three-columns-black {
+    padding: 40px;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    background-color: #191919;
+    color: white;
+    border-bottom: 3px solid #c97a7b;
+}
+
+.three-columns-black a {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+}
+
+.three-columns-black a:hover {
+    color: #c97a7b;
+}
+
+.section-light {
+    padding: 40px;
+}
+
+.copyright {
+    font-family: 'Work Sans', sans-serif;
+    text-align: center;
+    margin-top: 20px;
+}
+
+input,
+textarea,
+select {
+    font-family: 'Work Sans', sans-serif;
+    width: 90%;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.shadow {
+    box-shadow: 10px 5px 15px #c4c1c1;
+}
+
+.portfolio-image {
+    padding: 0 0 80px 0;
+}
