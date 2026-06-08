@@ -53,11 +53,12 @@ nav {
 .hero-text {
     font-family: 'Playfair Display', serif;
     color: #191919;
-    font-size: 80px;
+    font-size: 6em;
     font-weight: 300;
     line-height: 0.9;
     text-align: center;
     margin: auto 60px;
+    padding-bottom: 0.15em;
 }
 
 
@@ -114,7 +115,6 @@ h1 {
     font-size: 80px;
     font-weight: 300;
     line-height: 0.9;
-    margin-top: -20px;
 }
 
 h2 {
@@ -172,8 +172,8 @@ a:hover {
 }
 
 .large-text {
-    font-size: 100px;
-    margin-top: 0px;
+    font-size: 6em;
+    margin: 10px;
 }
 
 .pink-text {
@@ -197,6 +197,7 @@ a:hover {
 }
 
 .tag {
+    cursor: help;
     font-family: 'Manrope', 'Work Sans', sans-serif;
     font-size: 14px;
     color: #f5f0ed;
@@ -214,7 +215,6 @@ a:hover {
 .copyright {
     font-family: 'Work Sans', sans-serif;
     text-align: center;
-    margin-top: 20px;
 }
 
 input,
@@ -226,4 +226,71 @@ select {
     border-radius: 10px;
     font-size: 16px;
     box-sizing: border-box;
+}
+
+.portfolio-image {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.portfolio-image.scale-up {
+    transform: scale(1.05);
+}
+
+.gradient-hover {
+
+    display: inline-block;
+
+    transition: all 0.5s ease;
+
+}
+
+.rainbow-heading {
+    transition: all 0.3s ease;
+}
+
+.rainbow-heading:hover {
+    background: linear-gradient(
+        90deg,
+        #1f3d3a,
+        #4f7c74,
+        #8eb5a6,
+        #c97a7b,
+        #e5a5a6,
+        #c97a7b,
+        #1f3d3a
+    );
+    background-size: 400% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: rainbow-flow 2s linear infinite;
+}
+
+@keyframes rainbow-flow {
+    from {
+        background-position: 0% 50%;
+    }
+    to {
+        background-position: 100% 50%;
+    }
+}
+
+#topBtn {
+    font-size: 3em;
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    color:#c97a7b;
+}
+
+@media (max-width: 768px) {
+    .hero-text {
+        font-size: 50px;
+        margin: 20px;
+    }
+
+    .large-text {
+        font-size: 50px;
+    }
 }
